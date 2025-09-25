@@ -1,2 +1,5 @@
-def greet(name: str):
-    print(f"Hello, {name}! This project runs successfully.")
+import requests
+
+def fetch_github_status():
+    r = requests.get("https://github.com")
+    return r.status_code

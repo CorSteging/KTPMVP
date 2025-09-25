@@ -1,8 +1,8 @@
-# Demo Project
+# Demo UI Project with Dependencies
 
-A minimal Python project for testing automated environment setup scripts.
+A minimal Python Tkinter project with a dependency for testing automated environment setup scripts.
 
-## Usage
+## Run
 ```bash
 pip install -r requirements.txt
 python main.py
